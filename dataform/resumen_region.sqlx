@@ -1,0 +1,5 @@
+config { type: "table", schema: "rs_gold" }
+
+SELECT region, SUM(ingresos) AS ingresos, SUM(unidades) AS unidades
+FROM rs_gold.ventas_diarias
+GROUP BY region
